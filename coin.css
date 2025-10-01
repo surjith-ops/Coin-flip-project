@@ -1,0 +1,23 @@
+h1{
+  color: yellow;
+  text-align: center;
+}
+
+.main-grid{
+  display: flex;
+  place-content: center;
+  gap: 20px;
+  border: 1px;
+}
+
+button{
+  padding: 12px;
+  border-radius: 14px;
+  border-color: red;
+  color: black;
+  background-color: lightcyan;
+}
+
+body{
+  background-color: black;
+}

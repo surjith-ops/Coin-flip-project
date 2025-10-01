@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  
+  <title>Coin</title>
+  
+  <link rel="stylesheet" href="coin.css"></link>
+  
+</head>
+
+<body>
+   <h1>
+    Coin Flip
+    </h1>
+  
+  
+  <div class="main-grid">
+      
+    <div>
+      <button onclick="
+    const value = Math.random();
+    
+    let computerMove = '';
+    
+    let result = '';
+    
+    if( value >= 0 && value <= 1/2 ) {
+        computerMove = 'heads';
+    
+    }
+    else {
+      computerMove = 'tails';
+      
+    }
+    if (computerMove === 'heads') {
+      result = 'you won!';
+    } else {
+      result = 'you lost!';
+    }
+    
+    alert(`you choose heads the coin got flipped to ${computerMove} so ${result}`);
+    ">
+    Heads
+  </button>
+    </div>
+    <div>
+      <button onclick="
+    const value = Math.random();
+    
+    let computerMove = '';
+    
+    let result = '';
+    
+    if( 1/2 <= value && value <= 1 ) {
+        computerMove = 'tails';
+    
+    }
+    else {
+      computerMove = 'heads';
+      
+    }
+    if (computerMove === 'tails') {
+      result = 'you won!';
+    } else {
+      result = 'you lost!';
+    }
+    
+    alert(`you choose tails the coin got flipped to ${computerMove} so ${result}`);
+    ">
+    Tails
+  </button>
+    </div>
+  </div>
+  
+  
+  
+  
+  <script>
+       function chooseMove() {
+         
+       }
+  
+  </script>
+  
+</body>
+</html>
